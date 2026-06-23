@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Palette, Mail, Heart } from "lucide-react";
+import Image from "next/image";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -9,23 +10,21 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-4 gap-12">
         {/* Branding & Logo */}
         <div className="md:col-span-2 space-y-6">
-          <Link href="/" className="flex items-center space-x-2 group w-fit">
-            <Palette className="h-8 w-8 text-brand-rose group-hover:rotate-12 transition-transform duration-300" />
-            <div className="flex flex-col">
-              <span className="font-serif text-xl font-bold tracking-wider text-white">
-                FAC
-              </span>
-              <span className="text-[10px] tracking-[0.2em] text-slate-400 font-sans uppercase">
-                IIT Kanpur
-              </span>
-            </div>
-          </Link>
+          <Link href="/" className="group w-fit">
+            <Image
+              src="/faclogo.png"
+              alt="Fine Arts Club IIT Kanpur"
+              width={180}
+              height={45}
+              className="h-30 w-auto object-contain"
+            />
+        </Link>
           <p className="max-w-sm text-sm leading-relaxed">
             The Fine Arts Club of IIT Kanpur is a community of painters, sketchers, sculptors, and digital artists pushing the boundaries of creativity and expression on campus.
           </p>
           <div className="flex space-x-4">
             <a
-              href="https://instagram.com"
+              href="https://www.instagram.com/fac_iitk/"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2.5 rounded-full bg-slate-900 border border-white/5 hover:border-brand-rose hover:text-brand-rose text-slate-400 transition-colors duration-300 flex items-center justify-center"

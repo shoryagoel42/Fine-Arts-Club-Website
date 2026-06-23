@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Palette } from "lucide-react";
+import Image from "next/image";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -45,16 +46,15 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
         {/* Logo */}
-        <Link href="/" className="flex items-center space-x-2 group">
-          <Palette className="h-8 w-8 text-brand-rose group-hover:rotate-12 transition-transform duration-300" />
-          <div className="flex flex-col">
-            <span className="font-serif text-xl font-bold tracking-wider text-white">
-              FAC
-            </span>
-            <span className="text-[10px] tracking-[0.2em] text-slate-400 font-sans uppercase">
-              IIT Kanpur
-            </span>
-          </div>
+        <Link href="/" className="flex items-center group">
+          <Image
+            src="/faclogo.png"
+            alt="Fine Arts Club IIT Kanpur"
+            width={0}
+            height={0}
+            sizes="100vw"
+            className="h-10 w-auto"
+          />
         </Link>
 
         {/* Desktop Nav */}
