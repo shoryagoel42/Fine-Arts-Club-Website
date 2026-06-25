@@ -74,41 +74,6 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative w-full">
         <ArtworkSlideshow />
-        
-        {/* Floating Hero Content Overlay */}
-        <div className="absolute inset-0 flex flex-col justify-center items-center text-center z-20 pointer-events-none px-6">
-          <motion.div
-            initial={{ opacity: 0, y: -30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.2 }}
-            className="space-y-4 max-w-4xl"
-          >
-            <span className="text-xs md:text-sm font-semibold uppercase tracking-[0.3em] text-brand-rose bg-slate-950/60 border border-white/5 px-4 py-2 rounded-full backdrop-blur-md inline-block pointer-events-auto">
-              Welcome to the Creative Canvas of IITK
-            </span>
-            <h1 className="font-serif text-5xl md:text-8xl font-bold tracking-tight text-white leading-tight drop-shadow-lg select-none">
-              Where Minds Imagine,<br />
-              <span className="text-gradient-artistic">Hands Create.</span>
-            </h1>
-            <p className="text-sm md:text-lg text-slate-300 max-w-xl mx-auto drop-shadow font-light select-none">
-              Explore the artistic vision of the student community at the Indian Institute of Technology, Kanpur.
-            </p>
-            <div className="pt-6 flex flex-col sm:flex-row justify-center items-center gap-4 pointer-events-auto">
-              <Link
-                href="/gallery"
-                className="px-8 py-3.5 rounded-full text-sm font-semibold uppercase tracking-wider bg-gradient-to-r from-brand-violet to-brand-rose hover:from-brand-rose hover:to-brand-violet text-white transition-all duration-300 shadow-lg shadow-brand-violet/20 hover:scale-105"
-              >
-                Browse Gallery
-              </Link>
-              <Link
-                href="/join"
-                className="px-8 py-3.5 rounded-full text-sm font-semibold uppercase tracking-wider bg-slate-900/80 hover:bg-slate-900 border border-white/10 hover:border-brand-rose text-white transition-all duration-300 backdrop-blur-sm hover:scale-105"
-              >
-                Join the Club
-              </Link>
-            </div>
-          </motion.div>
-        </div>
       </section>
 
       {/* Main Container */}
